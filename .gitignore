@@ -1,0 +1,23 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Caches do Python
+__pycache__/
+*.pyc
+
+# Arquivos do VS Code / IDEs
+.vscode/
+.idea/
+
+# Arquivos pesados de log ou fotos de teste temporárias
+*.log
+*.jpg
+*.png
+
+# Ignorar arquivos compactados
+*.zip
+
+# Ignorar dados de teste pesados do laboratório
+cemtec_v3/data/
